@@ -29,8 +29,11 @@ jobs:
       - name: Install dependencies
         run: npm install --legacy-peer-deps
 
+      - name: Fix relative asset paths
+        run: sed -i 's|"/products/|"./products/|g' src/data/importedCatalog.json src/components/StoreHero.tsx
+
       - name: Build production bundle
-        run: npm run build
+        run: npx vite build --base=./
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
