@@ -1,0 +1,6 @@
+{
+  "name": "Made by Elesh",
+  "description": "Премиальное оформление каналов и стримов, кастомные аватарки и моушн-видео от Made by Elesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
